@@ -48,6 +48,26 @@ Here are some of the awesome web games featured in this repo:
 - **Description:** Trick or Take is a fast-paced Halloween multiplayer browser game where players sneak through haunted neighborhoods, snatch candy from roaming ghosts, and compete against friends in real-time 60-second rounds. Features built-in spatial voice chat powered by Agora WebRTC so players can talk, scream, and laugh together directly in the browser with room codes and zero sign-up required. Completely [open-source](https://github.com/zicojiao/trick-or-take).
 - **Link:** [Play Now](https://trickortake.com/) | [GitHub Repository](https://github.com/zicojiao/trick-or-take)
 
+### 7. [Warship Workshop](https://antgames.ai/play/warship-workshop/)
+- **Genre:** Strategy / Auto battler
+- **Description:** A free 3D warship builder: design your ship part by part, press FIGHT, watch it battle and climb an online ladder. Free, no pay to win, no sign-up, nothing to install.
+- **Link:** [Play Now](https://antgames.ai/play/warship-workshop/)
+
+### 8. [Bridge Stress Test](https://antgames.ai/play/bridge-stress-test/)
+- **Genre:** Physics / Simulation
+- **Description:** Draw a bridge of timber, rope, iron and steel, then run a train over it. Colours show which bars are squeezed and which stretched. Sixty levels on five railway lines.
+- **Link:** [Play Now](https://antgames.ai/play/bridge-stress-test/)
+
+### 9. [Scarecrow Smasher](https://antgames.ai/play/scarecrow-smasher/)
+- **Genre:** Action / Arena
+- **Description:** An arena brawler where you only move: an iron ball on a chain swings by itself and smashes the scarecrows you run up to. Beat eight waves and the Scarecrow King.
+- **Link:** [Play Now](https://antgames.ai/play/scarecrow-smasher/)
+
+### 10. [Star Against the Dark](https://antgames.ai/play/star-against-the-dark/)
+- **Genre:** Roguelite / Survivor
+- **Description:** You are a newborn star and the worlds you kindle into orbit are your weapons. Survive five epochs of the encroaching Dark. Free, no account.
+- **Link:** [Play Now](https://antgames.ai/play/star-against-the-dark/)
+
 ## Contributing
 
 Contributions to this repository are welcome! Here’s how you can help:
