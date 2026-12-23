@@ -48,6 +48,11 @@ Here are some of the awesome web games featured in this repo:
 - **Description:** Trick or Take is a fast-paced Halloween multiplayer browser game where players sneak through haunted neighborhoods, snatch candy from roaming ghosts, and compete against friends in real-time 60-second rounds. Features built-in spatial voice chat powered by Agora WebRTC so players can talk, scream, and laugh together directly in the browser with room codes and zero sign-up required. Completely [open-source](https://github.com/zicojiao/trick-or-take).
 - **Link:** [Play Now](https://trickortake.com/) | [GitHub Repository](https://github.com/zicojiao/trick-or-take)
 
+### 7. [Special Striker](https://games.poisongames.workers.dev/en/games/special-striker/)
+- **Genre:** Shooter / Multiplayer
+- **Description:** Special Striker is a 3D first-person shooter that runs directly in the browser on phones and desktops. Go in alone and take back a chain of islands across 30 missions with 14 weapons, a buggy and a bike, or play online with a quick start or an invite link: matches of up to 3v3, or co-op missions for up to 6 players. No sign-up and no download. Free, supported by ads.
+- **Link:** [Play Now](https://games.poisongames.workers.dev/en/games/special-striker/)
+
 ## Contributing
 
 Contributions to this repository are welcome! Here’s how you can help:
